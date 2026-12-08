@@ -1,0 +1,10 @@
+*.zip
+*.tar
+*.tar.gz
+*.env
+.env*
+node_modules/
+.vercel/
+private/
+paid-package/
+.DS_Store
