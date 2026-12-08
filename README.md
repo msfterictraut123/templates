@@ -15,3 +15,8 @@ KSh 2,500 locally or $19 internationally. One finished personal or client websit
 
 ## Private source package
 Keep it outside this repository and deployment directory, even if the repository is private. The ignore file excludes ZIPs and typical private-package folders. Inspect staged files before pushing.
+
+## Live site
+https://msfterictraut123.github.io/templates/
+
+GitHub Pages publishes the root of main. The repository is public and contains promotional materials only; paid storefront source and ZIP files remain outside it.
